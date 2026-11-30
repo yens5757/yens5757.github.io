@@ -130,6 +130,20 @@ export const PROJECTS: Project[] = [
     },
   },
   {
+    name: 'Lunar Landing Site Navigator', kicker: 'Hackathon · Nov 2026', icon: 'globe', featured: true,
+    summary:
+      'Co-built for the NASA Space Apps Challenge: a web app that ranks lunar south pole landing sites by sunlight, ' +
+      'Earth contact and rover survival. A Unity WebGL 3D view of NASA 5 m terrain with true Sun shadows is ' +
+      'controlled from React, and horizons and eclipses are computed from NASA LOLA and SPICE data via ray-marching ' +
+      'and circle-overlap geometry. It ships rover power presets, eclipse alerts and QR-shareable mission cards ' +
+      'that restore the app state.',
+    stats: ['NASA Space Apps 2026', 'NASA 5 m terrain in 3D', 'LOLA + SPICE data'],
+    tags: ['Unity WebGL', 'React', 'NASA LOLA', 'SPICE', 'Ray-marching'],
+    links: [
+      { label: 'Live site', href: 'https://space.universal-approximation.com/', icon: 'ext' },
+    ],
+  },
+  {
     name: 'TaskFlow', kicker: 'Team lead · Aug – Oct 2026', icon: 'layers', featured: true,
     summary:
       'A full-stack event and task management dashboard for Monash Squash Club, integrating the Humanitix API ' +
@@ -184,7 +198,7 @@ export const EDUCATION: Entry[] = [
   {
     title: 'Bachelor of Computer Science', org: 'Monash University', where: 'Melbourne', when: '2024 – 2027',
     points: [
-      'GPA 3.5 / 4.0.',
+      'GPA 3.54 / 4.0.',
       'Transferred from Swinburne with 11 of 12 units credited.',
       'Coursework: Data Structures & Algorithms, Databases, Web Development, Discrete & Continuous Mathematics.',
     ],
@@ -209,5 +223,5 @@ export const SKILLS: { group: string; icon: IconName; items: string[] }[] = [
   { group: 'Languages', icon: 'code', items: ['Python', 'TypeScript', 'JavaScript', 'SQL', 'C#', 'C++', 'Kotlin', 'Java', 'Ruby'] },
   { group: 'Frameworks & libraries', icon: 'layers', items: ['React', 'Next.js', 'Angular', 'Tailwind CSS', 'Node.js', 'Express', 'Jetpack Compose', 'asyncio'] },
   { group: 'Databases & cloud', icon: 'database', items: ['PostgreSQL', 'Supabase', 'pgvector', 'MySQL', 'MongoDB', 'Redis', 'Oracle', 'DuckDB', 'AWS', 'Azure'] },
-  { group: 'Practices & tools', icon: 'wrench', items: ['Data structures & algorithms', 'OOP', 'Functional programming', 'REST APIs', 'Unit testing', 'Git', 'GitHub Actions', 'Linux (NixOS)', 'Jira'] },
+  { group: 'Practices & tools', icon: 'wrench', items: ['Data structures & algorithms', 'OOP', 'Functional programming', 'REST APIs', 'Unit testing', 'CI/CD', 'Git', 'GitHub Actions', 'Linux (NixOS)', 'Jira'] },
 ];

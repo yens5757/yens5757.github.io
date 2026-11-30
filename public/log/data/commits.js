@@ -37,7 +37,7 @@ export const COMMITS = [
     del: [], url: "https://github.com/yens5757/ray-vanguard" },
 
   { branch: "school",   hash: "a01f3e2", date: "Jun 2024", ongoing: true, msg: "Transferred to CS @ Monash",
-    add: ["GPA 3.5 / 4.0", "major: Advanced Computer Science"], del: ["Swinburne"] },
+    add: ["GPA 3.54 / 4.0", "major: Advanced Computer Science"], del: ["Swinburne"] },
 
   { branch: "projects", hash: "7d2b9c4", date: "Nov 2024", msg: "Driver Tracker",
     add: ["Full-stack driver dispatch + task allocation system", "Angular · Node/Express · MongoDB · Socket.io · AWS"],
@@ -85,6 +85,11 @@ export const COMMITS = [
     add: ["Do brokers paid for order flow give worse fills? Joins SEC Rule 605 + 606 disclosures",
           "Weekly automated pipeline: Python · DuckDB/SQL · React + TypeScript · GitHub Actions"],
     del: [], url: "https://fillsandfees.com/" },
+
+  { branch: "projects", hash: "e7a2c94", date: "Nov 2026", msg: "Lunar Landing Site Navigator",
+    add: ["NASA Space Apps: ranks lunar south pole landing sites by sunlight, Earth contact and rover survival",
+          "Unity WebGL 3D terrain with true Sun shadows · React · NASA LOLA + SPICE"],
+    del: [], url: "https://space.universal-approximation.com/" },
 
   { branch: "work",     hash: "a7c3d58", date: "Dec 2026", end: "Feb 2027", msg: "Incoming Strategy and Product Intern @ Jane Street",
     add: ["Hong Kong"], del: [] },
